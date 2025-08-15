@@ -1,0 +1,31 @@
+Source: lat
+Section: utils
+Priority: optional
+Maintainer: loongson <loongson@loongson.cn>
+Standards-Version: 4.4.1
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 12), 
+               autotools-dev, 
+               git,
+               ninja-build,
+               libssl-dev,
+               libc6,
+               gcc,
+               g++,
+               pkg-config,
+               libglib2.0-dev,
+               libdrm-dev,
+               lsb-release,
+               make,
+               python3-setuptools,
+Vcs-Browser: https://github.com/lat-opensource/lat
+Vcs-Git: https://github.com/lat-opensource/lat
+Homepage: https://github.com/lat-opensource/lat/blob/master/README.rst
+
+Package: lat
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Loongson Architecture Translator for x86
+ LATX (Loongson Architecture Translator for x86) is a high-performance
+ user-level binary translator designed specifically for the LoongArch architecture,
+ enabling efficient execution of x86 applications on Loongson-based systems.

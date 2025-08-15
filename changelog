@@ -1,0 +1,5 @@
+lat (1.6.1-1) unstable; urgency=medium
+
+  * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+
+ -- root <root@unknown>  Fri, 08 Aug 2025 14:48:29 +0800
